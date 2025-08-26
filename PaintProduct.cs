@@ -1,3 +1,5 @@
+using System;
+
 public class PaintProduct
 {
     public const string PREFIX = "PRODUCT_";
@@ -45,5 +47,19 @@ public class PaintProduct
         }
 
         return rate * ProductPrice;
+    }
+
+    public bool isExpired(PaintProduct product, DateTime productDate)
+    {
+        //bool isExpired = (datetime.now - productDate).days > 720 ;
+        DateTime currentDate = DateTime.Now;
+        int days = DateTimeHelper.GetDaysBetweenDates(productDate, currentDate);
+
+        if (days >= 720)
+        {
+            return true;
+        }
+        return false;
+            
     }
 }

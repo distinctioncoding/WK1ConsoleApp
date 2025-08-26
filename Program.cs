@@ -1,4 +1,6 @@
-﻿namespace WK1ConsoleApp;
+﻿using System;
+
+namespace WK1ConsoleApp;
 
 class Program
 {
@@ -97,6 +99,29 @@ class Program
 
         NipponPaint nipponPaint = new NipponPaint();
         nipponPaint.DisplayProductInfo();
+
+        DateTime oldDate = DateTime.Now.AddDays(-30);
+        DateTime currentDate = DateTime.Now;
+
+        // DateTimeHelper.GetDaysBetweenDates(oldDate, currentDate);
+
+        oldDate.GetDaysBetweenDates(currentDate);
+
+
+        List<PaintProduct> products = new List<PaintProduct>()
+        {
+            new PaintProduct("Dulux", 100, "Dulux Description"),
+            new PaintProduct("Nippon", 200, "Nippon Description"),
+            new PaintProduct("Basic", 300, "Basic Description")
+        };
+
+        User<int> user = new User<int>();
+
+
+        Dictionary<int, string> productNamesDic = new Dictionary<int, string>();
+        productNamesDic.Add(1, "Dulux");
+        string name = productNamesDic[1];
+
 
     }
 }

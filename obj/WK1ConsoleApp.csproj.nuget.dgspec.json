@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj": {}
+    "C:\\Users\\华为\\wk1\\WK1ConsoleApp-1\\WK1ConsoleApp.csproj": {}
   },
   "projects": {
-    "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj": {
+    "C:\\Users\\华为\\wk1\\WK1ConsoleApp-1\\WK1ConsoleApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj",
+        "projectUniqueName": "C:\\Users\\华为\\wk1\\WK1ConsoleApp-1\\WK1ConsoleApp.csproj",
         "projectName": "WK1ConsoleApp",
-        "projectPath": "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj",
-        "packagesPath": "C:\\Users\\yuyan\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\obj\\",
+        "projectPath": "C:\\Users\\华为\\wk1\\WK1ConsoleApp-1\\WK1ConsoleApp.csproj",
+        "packagesPath": "C:\\Users\\华为\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\华为\\wk1\\WK1ConsoleApp-1\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\yuyan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\华为\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -65,7 +66,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
