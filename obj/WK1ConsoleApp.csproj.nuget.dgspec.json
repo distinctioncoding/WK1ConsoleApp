@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj": {}
+    "C:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj": {}
   },
   "projects": {
-    "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj": {
+    "C:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj",
+        "projectUniqueName": "C:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj",
         "projectName": "WK1ConsoleApp",
-        "projectPath": "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj",
+        "projectPath": "C:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\WK1ConsoleApp.csproj",
         "packagesPath": "C:\\Users\\yuyan\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\obj\\",
+        "outputPath": "C:\\Users\\yuyan\\wk1\\WK1ConsoleApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

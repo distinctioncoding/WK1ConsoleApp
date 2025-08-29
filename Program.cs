@@ -98,6 +98,23 @@ class Program
         NipponPaint nipponPaint = new NipponPaint();
         nipponPaint.DisplayProductInfo();
 
+
+        DateTime oldDate = DateTime.Now.AddDays(-30);
+        DateTime currentDate = DateTime.Now;
+
+        // DateTimeHelper.GetDaysBetweenDates(oldDate, currentDate); 
+
+        oldDate.GetDaysBetweenDates(currentDate);
+
+        List<string> lists = new List<string>();
+
+        User<int> user = new User<int>() { };
+
+        Dictionary<int, string> productNamesDic = new Dictionary<int, string>();
+        productNamesDic.Add(10, "Dulux");
+
+        string name = productNamesDic[10];
+
     }
 }
 

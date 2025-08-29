@@ -46,4 +46,10 @@ public class PaintProduct
 
         return rate * ProductPrice;
     }
+
+    public bool IsExpired()
+    {
+        bool isExpired = (DateTime.Now - CreateTime).Days > 720;
+        return isExpired;
+    }
 }
