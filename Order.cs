@@ -40,7 +40,9 @@ public class Order
 
     public PaintProduct FindProductByName(string productName)
     {
-        PaintProduct product = PaintProducts.FirstOrDefault(p => p.ProductName == productName);
+        Func<PaintProduct, bool> func = paintProduct => paintProduct.ProductName == productName;
+
+        PaintProduct product = PaintProducts.FirstOrDefault(func);
 
         if (product == null)
         {

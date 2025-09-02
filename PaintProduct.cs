@@ -1,5 +1,6 @@
 public class PaintProduct
 {
+    public int PaintProductId { get; set; }
     public const string PREFIX = "PRODUCT_";
 
     public readonly DateTime CreateTime;

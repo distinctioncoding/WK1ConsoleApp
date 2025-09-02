@@ -12,6 +12,11 @@ class Program
         System.Console.WriteLine(description);
     }
 
+    public static int Add(int x , int y)
+    {
+        return x + y;
+    }
+
     static void Main(string[] args)
     {
         string paintProductName = "Dulux";
@@ -114,6 +119,16 @@ class Program
         productNamesDic.Add(10, "Dulux");
 
         string name = productNamesDic[10];
+
+        Operation operation = y => y++;
+
+        int resultOperation = operation(2);
+
+        Func<int, int, int> func = Add; //用匿名函数lambda表达式赋值给func委托
+
+        PaintStore store1 = PaintStore.GetInstance();
+
+        //拿到数据或者成员数据永远是一样， 共享的
 
     }
 }

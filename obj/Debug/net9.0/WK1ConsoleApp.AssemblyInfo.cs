@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WK1ConsoleApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53440d070af419657e7aa00742766128dcb04a3f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c7c890fcffc9f15103894549187e911813e62c8")]
 [assembly: System.Reflection.AssemblyProductAttribute("WK1ConsoleApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WK1ConsoleApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
